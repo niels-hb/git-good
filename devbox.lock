@@ -42,6 +42,44 @@
           "store_path": "/nix/store/b68ap3lrflsjwqshb0y3g7i64a2mi8rp-go-1.27.5"
         }
       }
+    },
+    "goreleaser@2.20.7": {
+      "last_modified": "2026-12-31T06:48:56Z",
+      "resolved": "github:NixOS/nixpkgs/2996381a2e5e795cb45c4fa0d24255d4684a71f1#goreleaser",
+      "source": "devbox-search",
+      "version": "2.20.7",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/8vrxr9apssy80p5a6i2z22y0bgbcdmdj-goreleaser-2.20.7",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/8vrxr9apssy80p5a6i2z22y0bgbcdmdj-goreleaser-2.20.7"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1dcyn8i646asiw09q8nimg0lg32nlhxa-goreleaser-2.20.7",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1dcyn8i646asiw09q8nimg0lg32nlhxa-goreleaser-2.20.7"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/9yqywja3yyak6crvk9g8372gzkzsycz1-goreleaser-2.20.7",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/9yqywja3yyak6crvk9g8372gzkzsycz1-goreleaser-2.20.7"
+        }
+      }
     }
   }
 }
